@@ -6,3 +6,4 @@ Whoop whoop. Booya
 
 ***
 
+[Monthly Meeting Notes](https://github.com/ColectivaLegal/waisn-tech-team/wiki/Monthly-Meeting-Notes)
